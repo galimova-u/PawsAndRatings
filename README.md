@@ -24,6 +24,6 @@ To reproduce the research, follow these steps:
 - Make sure that the required datasets are available before running the notebooks.
 
 ## Project Status
-This README is subject to change as the research project progresses untill 7.12.2026.
+Is considered done and will not be supported any further.
 
 [Kaggle link](https://www.kaggle.com/datasets/marlesson/myanimelist-dataset-animes-profiles-reviews?select=animes.csv)
