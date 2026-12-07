@@ -13,7 +13,6 @@ The authors' motivation for conducting this research is to achieve the objective
 The repository contains the following files and directories:
 - data — contains the datasets used for the research.
 - Three .ipynb files — contain the authors' tasks, their progress, and the corresponding analysis.
-- Testing files — contain materials related to project testing.
 - README.md — provides an overview of the project and instructions for reproducing the research.
 
 ## How to Reproduce the Research
